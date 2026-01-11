@@ -1,0 +1,13 @@
+.venv/
+results/
+links/
+posts/
+input/
+output/
+cookies/
+__pycache__/
+emails.txt
+cookies.txt
+test.py
+.env
+*.ttf
